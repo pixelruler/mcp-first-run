@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "command": "probe",
+  "mode": "legacy",
+  "status": "pass",
+  "evidence": "observed",
+  "protocol_version": "2025-11-25",
+  "server": {
+    "name": "bookshelf-fixture",
+    "version": "1.0.0"
+  },
+  "capabilities": {
+    "tools": {}
+  },
+  "tools": [
+    {
+      "name": "find_book",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "title"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "list_shelves",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false
+      }
+    }
+  ],
+  "counts": {
+    "tools": 2
+  },
+  "findings": []
+}

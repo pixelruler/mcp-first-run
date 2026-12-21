@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-first-run"
+version = "0.1.0"
+description = "Check local MCP configuration and catch tool contract changes before release."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "MCP First Run contributors"}]
+keywords = ["mcp", "model-context-protocol", "compatibility", "cli", "testing"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Software Development :: Testing"
+]
+dependencies = []
+
+[project.scripts]
+mcp-first-run = "mcp_first_run.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["mcp_first_run*"]

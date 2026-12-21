@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="240" viewBox="0 0 840 240" role="img" aria-labelledby="title desc">
+<title id="title">MCP First Run</title><desc id="desc">A release preflight: inspect the config, observe the server and compare contracts.</desc>
+<rect width="840" height="240" rx="24" fill="#101a1d"/>
+<path d="M39 167V66m32 101V94m32 73v-58m32 58v-83" fill="none" stroke="#294342" stroke-width="2"/>
+<path d="m38 157 31-56 32 24 33-52" fill="none" stroke="#50e8b5" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="134" cy="73" r="8" fill="#f0ffc1"/>
+<text x="183" y="101" font-family="ui-monospace,monospace" font-size="24" font-weight="bold" fill="#50e8b5">RELEASE PREFLIGHT</text>
+<text x="180" y="152" font-family="system-ui,sans-serif" font-size="54" font-weight="bold" fill="#eff5ed">MCP First Run</text>
+<text x="184" y="191" font-family="system-ui,sans-serif" font-size="21" fill="#aeccbf">Inspect config. Observe runtime. Compare contracts.</text>
+</svg>

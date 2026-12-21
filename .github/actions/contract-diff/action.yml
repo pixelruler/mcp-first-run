@@ -1,0 +1,18 @@
+name: MCP First Run contract diff
+description: Compare two saved MCP inventories in the workspace without launching a server.
+inputs:
+  baseline:
+    description: Reviewed baseline JSON file, relative to the checked-out workspace
+    required: true
+  candidate:
+    description: Candidate JSON file, relative to the checked-out workspace
+    required: true
+runs:
+  using: composite
+  steps:
+    - name: Compare local reports
+      shell: bash
+      env:
+        MCP_BASELINE: ${{ inputs.baseline }}
+        MCP_CANDIDATE: ${{ inputs.candidate }}
+      run: python -I -B "$GITHUB_ACTION_PATH/run.py"

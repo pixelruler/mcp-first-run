@@ -1,0 +1,4 @@
+include LICENSE README.md SECURITY.md CONTRIBUTING.md
+recursive-include docs *.md *.svg
+recursive-include examples *.py *.json *.md
+recursive-include tests *.py
