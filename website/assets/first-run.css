@@ -1,0 +1,63 @@
+/* New project content and accessible controls, on top of the supplied page styles. */
+:root{--mfr-ink:#222222;--mfr-muted:#626262;--mfr-amber:#F4AA41;--mfr-border:#e3e3e3}
+html{scroll-behavior:smooth;scroll-padding-top:1rem}
+body{margin:0;background:#f5f5f5;color:var(--mfr-ink)}
+h2.text-\[\#8C8C8C\],p.text-\[\#8C8C8C\]{color:var(--mfr-muted)}
+:where(a,button,summary):focus-visible{outline:2px solid #744b1b;outline-offset:4px}
+[hidden]{display:none!important}
+.mfr-top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding-top:1.3rem;padding-bottom:1.2rem;border-bottom:1px solid #e8e8e8}
+.mfr-top>a{display:flex;align-items:center;gap:.7rem;font-weight:650;text-decoration:none;font-size:1rem}
+.mfr-mark{display:grid;place-items:center;width:2rem;height:2rem;border-radius:.55rem;background:#222;color:#ffe2ba;font:600 1rem ui-monospace,monospace}
+.mfr-top ul{list-style:none;display:flex;flex-wrap:wrap;gap:.45rem 1.1rem;margin:0;padding:0}
+.mfr-top li a{color:#505050;font-size:.875rem;text-decoration:none}
+.mfr-top li a:hover{text-decoration:underline}
+.mfr-hero-pattern{z-index:0;background-image:url("./pattern.svg");background-repeat:repeat;background-size:13rem 11rem;mask-image:linear-gradient(to bottom,#000 30%,transparent 100%);opacity:.75}
+.mfr-hero-text{z-index:1}
+.mfr-shot{background:#fff;min-height:0;aspect-ratio:auto}
+.mfr-app{min-width:0;border:1px solid var(--mfr-border);border-radius:inherit;overflow:hidden;background:white;text-align:left;color:var(--mfr-ink)}
+.mfr-app-bar{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.9rem 1.26rem;border-bottom:1px solid var(--mfr-border);background:#fbfbfb;font-size:.875rem}
+.mfr-app-bar span:last-child{color:var(--mfr-muted)}
+.mfr-demo{display:grid;grid-template-columns:minmax(12rem,19%) minmax(0,1fr);margin:0;padding:0;border:0}
+.mfr-demo legend{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%)}
+.mfr-radio{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.mfr-fixture-tabs{display:flex;flex-direction:column;gap:.35rem;background:#fafafa;border-right:1px solid var(--mfr-border);padding:1.15rem .8rem}
+.mfr-fixture-tabs span{font-weight:650;font-size:.8rem;color:#555;padding:0 .55rem .45rem}
+.mfr-fixture-tabs label{display:block;cursor:pointer;border:1px solid transparent;border-radius:.45rem;padding:.6rem .55rem;font-size:.875rem;color:#444;font-weight:600}
+.mfr-fixture-tabs label:hover{background:#f4f1eb}
+#demo-break:checked~.mfr-fixture-tabs label[for="demo-break"],#demo-pass:checked~.mfr-fixture-tabs label[for="demo-pass"]{background:#fff2dd;border-color:#efd1a7;color:#50320c}
+#demo-break:focus-visible~.mfr-fixture-tabs label[for="demo-break"],#demo-pass:focus-visible~.mfr-fixture-tabs label[for="demo-pass"]{outline:2px solid #744b1b;outline-offset:2px}
+.mfr-fixture-body{display:none;min-width:0;padding:1.5rem clamp(1rem,4vw,3rem) 2rem}
+#demo-break:checked~.mfr-fixture-fail,#demo-pass:checked~.mfr-fixture-pass{display:block}
+.mfr-fixture-body h2{font-size:clamp(1.15rem,3vw,1.85rem);margin:.3rem 0 .5rem;font-weight:550;line-height:1.15;letter-spacing:-.025em}
+.mfr-fixture-body p{font-size:1rem;color:var(--mfr-muted);margin:0 0 1.2rem;line-height:1.55}
+.mfr-badge{display:inline-block;border-radius:999px;padding:.28rem .57rem;font:650 .78rem ui-monospace,monospace;letter-spacing:.015em;color:#813131;background:#fbe5e4}
+.mfr-badge-ok{color:#1b5940;background:#e2f4eb}
+.mfr-console{border-radius:.65rem;border:1px solid #283243;background:#141926;color:#faf5ec;padding:1rem;margin:0;line-height:1.55;font: .875rem/1.55 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+.mfr-command{display:block;color:#ffd193;margin-bottom:.5rem}
+.mfr-console-note{margin-top:1rem!important;margin-bottom:0!important;font-size:.875rem!important}
+.mfr-workflow{display:flex;gap:.9rem;flex-wrap:wrap;justify-content:center}
+.mfr-workflow a{color:#332516;background:white;border:1px solid var(--mfr-border);border-radius:.75rem;padding:.65rem 1rem;text-decoration:none;font-weight:650}
+.mfr-workflow a:hover{border-color:#bc925b}
+.mfr-support-label{font-size:.875rem!important;color:#91520d!important;font-weight:650}
+.mfr-figure{margin:0;min-width:0}
+.mfr-figure figcaption{margin-top:.75rem;color:var(--mfr-muted);line-height:1.4;font-size:.875rem}
+.mfr-neutral-chip{color:#58452c;background:#fff2dd;border:1px solid #f0d7b3;border-radius:999px;padding:.35rem .65rem;font-size:.875rem;font-weight:650}
+.mfr-evidence{padding:.5rem 0}
+.mfr-evidence h3{font-size:clamp(1.45rem,4vw,2.25rem);font-weight:550;line-height:1.05;margin:0 0 .35rem;letter-spacing:-.03em}
+.mfr-evidence p{margin:0;color:#555;line-height:1.5;font-size:1rem}
+.mfr-install-code{max-width:100%;width:min(37rem,100%);box-sizing:border-box;display:grid;gap:.6rem}
+.mfr-install-code pre{border-color:#3b4351;background:#232a36}
+.mfr-install-code code{user-select:all}
+.mfr-copy{justify-self:center;color:#fff;cursor:pointer;background:transparent;border:1px solid #697382;border-radius:.65rem;padding:.4rem .75rem;font-size:.875rem}
+.mfr-copy:hover{background:#293747}
+.mfr-copy:focus-visible{outline-color:#ffd193}
+.mfr-faq summary{cursor:pointer;display:flex;align-items:center;justify-content:space-between;list-style:none}
+.mfr-faq summary::-webkit-details-marker{display:none}
+.mfr-faq summary::after{content:"+";color:#995815;font-size:1.35rem;line-height:1}
+.mfr-faq[open] summary::after{content:"−"}
+.mfr-faq p{color:var(--mfr-muted);padding:0 1rem 1.15rem 0;margin:0;line-height:1.55}
+.mfr-footer{display:flex;flex-wrap:wrap;gap:.65rem 1.4rem;justify-content:space-between;padding:1.3rem 0 2rem;border-top:1px solid var(--mfr-border);color:#565656;font-size:.875rem}
+.mfr-footer a{text-decoration:underline}
+@media(max-width:700px){.mfr-app-bar{font-size:.8rem;padding:.7rem .9rem}.mfr-demo{grid-template-columns:1fr}.mfr-fixture-tabs{display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;padding:.5rem .75rem;border:0;border-bottom:1px solid var(--mfr-border)}.mfr-fixture-tabs span{padding:0 .25rem 0 0}.mfr-fixture-tabs label{padding:.45rem .5rem}.mfr-fixture-body{padding:.9rem .75rem 1rem}.mfr-console{font-size:.8rem;padding:.8rem}.mfr-top{padding-top:.85rem;padding-bottom:.85rem}.mfr-top>a{font-size:.9rem}.mfr-top ul{gap:.45rem .75rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn-shimmer{display:none}}
+
