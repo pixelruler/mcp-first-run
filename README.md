@@ -15,17 +15,35 @@ Fixture runs: baseline=pass, candidate=pass
 
 That is output from the bundled demo, not a mock-up. The tool exits **1** for this change. It does not call the server's tools.
 
-## Try it
+## Try it in a minute
 
-From a checkout, with **Python 3.11+** (use a virtual environment if your system manages Python):
+Open a source checkout you can access, or extract the supplied source archive.
+These commands run at its root (the folder containing `pyproject.toml`).
+You need **Python 3.11+**. No package-index release is required.
+
+**macOS or Linux:** run the included demo directly, with no installation or network:
 
 ```sh
-python -m pip install .
-mcp-first-run demo             # same contract: pass
-mcp-first-run demo --breaking  # intentional break: fail
+PYTHONPATH=src python3 -m mcp_first_run demo
 ```
 
-The demo starts two short-lived local fixture processes and compares their real responses. For a source checkout without installing the package, on macOS/Linux use `PYTHONPATH=src python -m mcp_first_run demo`. No package-index release is assumed.
+**Windows PowerShell:**
+
+```powershell
+$env:PYTHONPATH = "src"
+py -3 -m mcp_first_run demo
+```
+
+A passing run prints `demo | PASS` and exits **0**. Next, run that same
+command with `--breaking` after `demo`. It deliberately exits **1** and names
+the newly required `language` input. Both fixture servers still start and list
+tools successfully. Run again without `--breaking` to get a green result.
+
+To install the short command, activate a virtual environment and run
+`python -m pip install .` **from this checkout**. Pip may fetch the build
+backend; the installed tool has no runtime dependencies. Then run
+`mcp-first-run demo` (or `python -m mcp_first_run demo` if the console command
+is not on PATH).
 
 ## Use it on a release
 
